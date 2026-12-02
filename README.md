@@ -130,8 +130,8 @@ flowchart LR
 
 ```bash
 # 1. Clone
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/chaitanya-kondemsetti/docuquery-pdf-rag.git
+cd docuquery-pdf-rag
 
 # 2. Create a virtual environment
 python -m venv .venv
